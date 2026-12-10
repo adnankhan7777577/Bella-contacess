@@ -1,0 +1,37 @@
+{
+  "videos": [
+    {
+      "id": "28NH9kuxQLY",
+      "title": "Bella’s Short #1",
+      "short": true
+    },
+    {
+      "id": "21BSb-hkVOw",
+      "title": "Bella’s Short #2",
+      "short": true
+    },
+    {
+      "id": "1h9ZF7Tt4B0",
+      "title": "Bella’s Short #3",
+      "short": true
+    },
+    {
+      "id": "WLAyTV5n2a0",
+      "title": "Bella’s Short #4",
+      "short": true
+    },
+    {
+      "id": "YtTZ_qIxDDU",
+      "title": "Bella’s Short #5",
+      "short": true
+    }
+  ],
+  "posts": [
+    {
+      "id": "welcome",
+      "title": "Welcome to my little corner ♡",
+      "date": "2026-12-10",
+      "body": "Hi, I’m Bella! This is where I share my outfits, beauty finds and everyday life between New York and Florida. Come back for new videos and a fresh post every day."
+    }
+  ]
+}
